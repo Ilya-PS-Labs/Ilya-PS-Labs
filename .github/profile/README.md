@@ -3,7 +3,7 @@
   <br />
   <p><b>Ilya Production Systems &amp; Engineering Laboratories</b> — هندسة الأنظمة البرمجية والأدوات التقنية</p>
   <p>
-    <a href="https://ilya-ps-labs.github.io/ilya-ps-labs-portal/">الموقع الرسمي</a> •
+    <a href="https://ilya-ps.pages.dev/">الموقع الرسمي</a> •
     <a href="../../CONTRIBUTING.md">المساهمة</a> •
     <a href="../../SECURITY.md">الأمان</a>
   </p>
