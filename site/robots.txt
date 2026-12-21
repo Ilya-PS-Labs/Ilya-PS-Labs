@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ilya-ps-labs.github.io/ilya-ps-labs-portal/sitemap.xml

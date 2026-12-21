@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ilya-PS Labs — Production Systems &amp; Engineering Laboratories</title>
+  <desc id="desc">Dark obsidian and metallic gold brand banner for Ilya-PS Labs, founded by Jalal (Elya).</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="50%" stop-color="#0c0f15"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#d4af37" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08090c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7ecc0"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7b1b"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d4af37" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d4af37" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+
+  <!-- Outer & Corner Architectural Borders -->
+  <rect x="14" y="14" width="1172" height="292" rx="14" fill="none" stroke="#d4af37" stroke-opacity="0.24" stroke-width="1.2"/>
+  <path d="M 38 14 L 14 14 L 14 38" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 1162 14 L 1186 14 L 1186 38" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 14 282 L 14 306 L 38 306" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 1186 282 L 1186 306 L 1162 306" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Decorative Accent Nodes (Right) -->
+  <g stroke="#d4af37" stroke-opacity="0.22" fill="none" stroke-width="1.2">
+    <path d="M 960 95 L 1060 95 L 1085 120 L 1140 120"/>
+    <path d="M 990 160 L 1135 160"/>
+    <path d="M 960 225 L 1060 225 L 1085 200 L 1140 200"/>
+    <circle cx="960" cy="95" r="3.5" fill="#d4af37" fill-opacity="0.5"/>
+    <circle cx="1140" cy="120" r="3.5" fill="#d4af37" fill-opacity="0.35"/>
+    <circle cx="990" cy="160" r="4" fill="#d4af37" fill-opacity="0.6"/>
+    <circle cx="1135" cy="160" r="3.5" fill="#f3e5ab" fill-opacity="0.6"/>
+    <circle cx="960" cy="225" r="3.5" fill="#d4af37" fill-opacity="0.5"/>
+    <circle cx="1140" cy="200" r="3.5" fill="#d4af37" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Hexagonal IPS Emblem (Left) -->
+  <g transform="translate(155, 160)">
+    <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="#0d1118" stroke="url(#gold)" stroke-width="2.8"/>
+    <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="none" stroke="#d4af37" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="0" y="13" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="url(#gold)">IPS</text>
+  </g>
+
+  <!-- Main Brand Typography -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="275" y="114" font-size="14" font-weight="600" letter-spacing="3.5" fill="#f3e5ab" fill-opacity="0.88">ILYA PRODUCTION SYSTEMS</text>
+    <text x="275" y="176" font-size="58" font-weight="800" letter-spacing="1.2" fill="url(#gold)">Ilya-PS Labs</text>
+    <rect x="275" y="196" width="520" height="1.5" fill="url(#goldLine)"/>
+    <text x="275" y="232" font-size="22" font-weight="500" fill="#cbd5e1">مختبرات إيليا للأنظمة والإنتاج البرمجي</text>
+
+    <!-- Pillars -->
+    <g font-size="13" font-weight="600" fill="#f3e5ab">
+      <rect x="275" y="254" width="128" height="26" rx="13" fill="#11151d" stroke="#d4af37" stroke-opacity="0.38"/>
+      <text x="339" y="272" text-anchor="middle">Core Systems</text>
+
+      <rect x="415" y="254" width="150" height="26" rx="13" fill="#11151d" stroke="#d4af37" stroke-opacity="0.38"/>
+      <text x="490" y="272" text-anchor="middle">Developer Tooling</text>
+
+      <rect x="577" y="254" width="122" height="26" rx="13" fill="#11151d" stroke="#d4af37" stroke-opacity="0.38"/>
+      <text x="638" y="272" text-anchor="middle">Obsidian UI</text>
+    </g>
+  </g>
+</svg>
