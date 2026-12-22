@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ilya-ps.pages.dev/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ilya-ps.pages.dev/img/logo.png</image:loc>
+      <image:title>Ilya-PS Labs Logo</image:title>
+      <image:caption>Ilya-PS Labs official organization logo by Ilya</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ilya-ps.pages.dev/img/og-banner.jpg</image:loc>
+      <image:title>Ilya-PS Labs Banner</image:title>
+    </image:image>
+  </url>
+</urlset>

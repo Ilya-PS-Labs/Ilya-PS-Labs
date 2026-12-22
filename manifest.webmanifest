@@ -1,0 +1,27 @@
+{
+  "name": "Ilya-PS Labs",
+  "short_name": "Ilya-PS",
+  "description": "Ilya-PS Labs — Software, Creative Engineering, Modern Systems, AI Research & APIs by Ilya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060103",
+  "theme_color": "#DC143C",
+  "icons": [
+    {
+      "src": "img/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "img/logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
