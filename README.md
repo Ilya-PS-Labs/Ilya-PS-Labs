@@ -11,7 +11,8 @@
 
 ## المشاريع (تحت التطوير)
 - **Nexo Web** — متصفح خفيف وسريع
-- **Titan AI** — منظومة ذكاء اصطناعي متقدمة
+- **Titan AI
+- **نهج السائرين** — منصة معرفية وتقنية** — منظومة ذكاء اصطناعي متقدمة
 
 ## الروابط الرسمية
 - GitHub: [Ilya-PS-Labs](https://github.com/Ilya-PS-Labs)
@@ -26,3 +27,5 @@
 ## الفهرسة (SEO)
 تتضمن المنصة ملفات `robots.txt` و`sitemap.xml` و`manifest.webmanifest` وبيانات JSON-LD منظمة (مخفية عن الواجهة وتُقرأ بواسطة محركات البحث).
 © 2026 Ilya | Ilya-PS Labs
+
+Support Email: ilyapslabs5@gmail.com
